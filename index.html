@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BAC Mathéleme — Calculateur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Landing -->
+<main class="landing" id="landing">
+  <div class="title">BAC Mathéleme</div>
+  <div class="subtitle">Calculateur de moyenne — شعبة رياضيات</div>
+  <div class="book-wrap">
+    <div class="book" id="book">📘<br>Calculer</div>
+  </div>
+</main>
+
+<!-- Calculator -->
+<section class="container" id="calculator">
+  <div class="card">
+    <h2>Calculateur de Moyenne — BAC (Mathématiques)</h2>
+    <p class="lead">Remplis tes notes (0–20). Le calcul se met à jour automatiquement.</p>
+    <table>
+      <thead>
+        <tr><th>Matière</th><th>Note</th><th>Coef</th><th>Résultat</th></tr>
+      </thead>
+      <tbody id="tbody">
+        <tr><td class="subject">رياضيات</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">7</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">فيزياء</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">6</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">لغة عربية</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">3</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">Française</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">English</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">Amazigh</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">علوم إسلامية</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">تاريخ وجغرافيا</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">علوم طبيعية</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">فلسفة</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">2</td><td class="res">0.00</td></tr>
+        <tr><td class="subject">رياضة</td><td><input class="note" type="number" min="0" max="20"></td><td class="coef">1</td><td class="res">0.00</td></tr>
+      </tbody>
+    </table>
+
+    <div class="result-row">
+      <div class="result-box" id="finalBox">Votre moyenne: <span id="moy">0.00</span></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="calcBtn">Calculer la moyenne</button>
+      <button class="btn btn-gold" id="downloadBtn">Télécharger</button>
+      <button class="btn btn-ghost" id="printBtn">Imprimer</button>
+      <button class="btn btn-ghost" id="resetBtn">Réinitialiser</button>
+    </div>
+  </div>
+</section>
+
+<!-- Félicitations message -->
+<div id="felicitationMsg" style="display:none;">🎉 Félicitations 🎉</div>
+
+<script src="script.js"></script>
+</body>
+</html>
